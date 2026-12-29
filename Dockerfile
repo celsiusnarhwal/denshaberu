@@ -8,7 +8,7 @@ USER nonroot
 
 WORKDIR /app/
 
-COPY --from=astral/uv:0.11 uv uvx /bin/
+COPY --from=astral/uv:0.14 uv uvx /bin/
 
 COPY pyproject.toml uv.lock /app/
 RUN uv sync
