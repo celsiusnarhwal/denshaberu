@@ -24,7 +24,7 @@ async def health():
 
 
 @app.get("/{key:path}")
-async def get_file(key: str):
+def get_file(key: str):
     s3 = boto3.client(
         "s3",
         endpoint_url=str(settings.endpoint_url),
