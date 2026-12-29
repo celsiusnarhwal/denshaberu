@@ -1,0 +1,13 @@
+[project]
+name = "shovel"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "boto3>=1.45.9",
+    "fastapi[standard]>=0.170.2",
+    "pydantic-settings>=2.16.4",
+]
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
